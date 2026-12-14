@@ -1072,6 +1072,22 @@
         border-radius: 10px !important;
       }
 
+      .workspace-body {
+        padding: 0.9rem 0.75rem calc(5.2rem + env(safe-area-inset-bottom, 0px)) !important;
+      }
+
+      .mobile-bottom-nav {
+        padding-bottom: env(safe-area-inset-bottom, 0px) !important;
+      }
+
+      .modal-overlay > div {
+        width: 95vw !important;
+        max-width: 95vw !important;
+        max-height: 92dvh !important;
+        overflow-y: auto !important;
+        -webkit-overflow-scrolling: touch;
+      }
+
       .admin-settings-grid {
         grid-template-columns: 1fr !important;
       }
@@ -1251,7 +1267,7 @@
         </div>
         <div style="line-height:1.5; color:#94a3b8;">
           • <strong>Últ. actualización:</strong><br>
-          &nbsp;&nbsp;<strong class="update-timestamp" id="last-update-timestamp" style="color:#10b981;">08/12/2026 12:29 PM</strong><br>
+          &nbsp;&nbsp;<strong class="update-timestamp" id="last-update-timestamp" style="color:#10b981;">14/12/2026 12:49 PM</strong><br>
           • <strong>Pymes Consolidado:</strong> En Vivo<br>
           • <strong>Retail Consolidado:</strong> En Vivo<br>
           • <strong>Seguridad:</strong> Cifrado SSO
@@ -1270,7 +1286,7 @@
           </button>
           <div class="topbar-title-group">
             <span class="topbar-crumb" id="topbar-crumb">DIRECCIÓN COMERCIAL • PANEL ADMINISTRATIVO • ⏱️ ACTUALIZADO:
-              <strong class="update-timestamp" id="topbar-update-timestamp">08/12/2026 12:29 PM</strong></span>
+              <strong class="update-timestamp" id="topbar-update-timestamp">14/12/2026 12:49 PM</strong></span>
             <h1 class="topbar-heading" id="topbar-heading">Centro de Control • Dashboards Consolidados Salesland</h1>
           </div>
         </div>
@@ -1719,6 +1735,7 @@
 
       async verifyServerSession() {
         const hasLocalSso = this._checkLocalSsoFallback();
+        let serverResponded = false;
         try {
           const res = await fetch('/api/auth/session', {
             method: 'GET',
@@ -1727,20 +1744,30 @@
             cache: 'no-store'
           });
           if (res.ok) {
-            const data = await res.json();
-            if (data && data.authenticated) {
-              const role = data.role === 'admin' ? 'admin' : 'supervisor';
-              this._sessionState = {
-                authenticated: true,
-                role,
-                username: String(data.username || ''),
-                name: String(data.name || '')
-              };
-              this._syncBrowserSsoState(role, true);
-              return true;
+            const ct = String(res.headers.get('content-type') || '').toLowerCase();
+            if (ct.includes('application/json')) {
+              serverResponded = true;
+              const data = await res.json();
+              if (data && data.authenticated) {
+                const role = data.role === 'admin' ? 'admin' : 'supervisor';
+                this._sessionState = {
+                  authenticated: true,
+                  role,
+                  username: String(data.username || ''),
+                  name: String(data.name || '')
+                };
+                this._syncBrowserSsoState(role, true);
+                return true;
+              }
             }
           }
         } catch (e) { }
+        // Si el servidor Node.js respondió activamente que NO hay sesión válida, limpiar estado local obsoleto
+        if (serverResponded) {
+          this._clearBrowserSsoState();
+          this._sessionState.authenticated = false;
+          return false;
+        }
         if (hasLocalSso) return true;
         this._sessionState.authenticated = false;
         return false;

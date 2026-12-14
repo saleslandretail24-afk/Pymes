@@ -591,6 +591,8 @@
       display: flex;
       justify-content: space-between;
       align-items: center;
+      flex-wrap: wrap;
+      gap: 0.2rem 0.45rem;
     }
 
     /* Segmented Equalizer Progress Bar */
@@ -626,6 +628,8 @@
       display: flex;
       align-items: center;
       justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 0.35rem 0.5rem;
       position: relative;
       z-index: 2;
     }
@@ -4947,6 +4951,245 @@
         width: 100% !important;
       }
     }
+
+    /* === ADAPTACIÓN MÓVIL INTEGRAL (TELÉFONOS 320px - 768px) === */
+    @media (max-width: 768px) {
+      html, body {
+        max-width: 100vw !important;
+        overflow-x: clip !important;
+        -webkit-text-size-adjust: 100%;
+      }
+      .dashboard-wrapper {
+        padding: 0.6rem 0.65rem calc(2rem + env(safe-area-inset-bottom, 0px)) !important;
+        max-width: 100vw !important;
+        overflow-x: clip !important;
+      }
+      .top-panel {
+        padding: 0.85rem 0.85rem !important;
+        gap: 0.75rem !important;
+        border-radius: 14px !important;
+        flex-direction: column !important;
+        align-items: stretch !important;
+      }
+      .brand-section {
+        width: 100% !important;
+      }
+      .brand-logo-text {
+        font-size: 1.05rem !important;
+        flex-wrap: wrap !important;
+        gap: 0.35rem !important;
+      }
+      .brand-subtitle-row {
+        flex-wrap: wrap !important;
+        gap: 0.45rem !important;
+      }
+      .last-update-pill {
+        font-size: 0.69rem !important;
+        padding: 0.25rem 0.55rem !important;
+        max-width: 100%;
+        flex-wrap: wrap;
+      }
+      .project-selector-pills {
+        width: 100% !important;
+        display: grid !important;
+        grid-template-columns: repeat(3, minmax(0, 1fr)) !important;
+        gap: 0.35rem !important;
+      }
+      .btn-project-pill {
+        width: 100% !important;
+        min-height: 36px !important;
+        justify-content: center !important;
+        padding: 0.4rem 0.35rem !important;
+        font-size: 0.72rem !important;
+        white-space: nowrap !important;
+      }
+      .header-filters-container {
+        width: 100% !important;
+        display: grid !important;
+        grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+        gap: 0.5rem !important;
+      }
+      .filter-box-card {
+        min-width: 0 !important;
+        width: 100% !important;
+        padding: 0.45rem 0.6rem !important;
+      }
+      .filter-box-card select {
+        width: 100% !important;
+        min-height: 34px !important;
+        font-size: 0.84rem !important;
+      }
+      .top-stat-card {
+        grid-column: 1 / -1 !important;
+        width: 100% !important;
+        justify-content: center !important;
+        padding: 0.55rem 0.9rem !important;
+      }
+      .header-utility-actions {
+        width: 100% !important;
+        display: flex !important;
+        flex-wrap: wrap !important;
+        gap: 0.38rem !important;
+        justify-content: flex-start !important;
+      }
+      .header-utility-actions .btn-action {
+        flex: 1 1 calc(33.33% - 0.38rem);
+        min-width: 96px;
+        min-height: 36px !important;
+        justify-content: center !important;
+        font-size: 0.72rem !important;
+        padding: 0.42rem 0.5rem !important;
+      }
+      .kpi-row-salesland {
+        grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+        gap: 0.65rem !important;
+        margin-bottom: 1.15rem !important;
+      }
+      .kpi-row-salesland .kpi-card-meta {
+        grid-column: 1 / -1 !important;
+      }
+      .salesland-card {
+        min-width: 0 !important;
+        min-height: auto !important;
+        padding: 0.95rem 1rem !important;
+        border-radius: 14px !important;
+      }
+      .hud-big-num {
+        font-size: 1.78rem !important;
+      }
+      .hud-code {
+        font-size: 0.74rem !important;
+      }
+      .hud-pill,
+      .hud-pill-var {
+        font-size: 0.68rem !important;
+        padding: 0.2rem 0.5rem !important;
+      }
+      .hud-meta-right {
+        font-size: 0.68rem !important;
+      }
+      .nav-tabs-wrapper {
+        display: flex !important;
+        overflow-x: auto !important;
+        -webkit-overflow-scrolling: touch;
+        gap: 0.4rem !important;
+        padding: 0.25rem 0.1rem 0.45rem !important;
+        flex-wrap: nowrap !important;
+        scrollbar-width: none;
+      }
+      .nav-tabs-wrapper::-webkit-scrollbar {
+        display: none;
+      }
+      .tab-item-btn {
+        flex: 0 0 auto !important;
+        white-space: nowrap !important;
+        min-height: 40px !important;
+        padding: 0.48rem 0.85rem !important;
+        font-size: 0.78rem !important;
+      }
+      .tab-desktop-text {
+        display: none !important;
+      }
+      .tab-mobile-text {
+        display: inline !important;
+      }
+      .content-card, .dashboard-card {
+        padding: 0.95rem 0.85rem !important;
+        border-radius: 14px !important;
+      }
+      .chart-mode-pill-group {
+        width: 100% !important;
+        display: grid !important;
+        grid-template-columns: repeat(4, minmax(0, 1fr)) !important;
+      }
+      .btn-chart-mode {
+        justify-content: center !important;
+        padding: 0.4rem 0.25rem !important;
+        font-size: 0.7rem !important;
+      }
+      .table-wrapper,
+      .pbi-table-scroll {
+        max-width: 100% !important;
+        overflow-x: auto !important;
+        -webkit-overflow-scrolling: touch;
+      }
+      .pbi-section-bar {
+        padding: 0.75rem 0.85rem !important;
+        gap: 0.65rem !important;
+      }
+      .pbi-view-pills {
+        width: 100% !important;
+        display: grid !important;
+        grid-template-columns: repeat(3, minmax(0, 1fr)) !important;
+      }
+      .pbi-view-pill {
+        text-align: center !important;
+        padding: 0.45rem 0.3rem !important;
+        font-size: 0.7rem !important;
+        min-height: 36px;
+      }
+      .pbi-card-body {
+        padding: 0.65rem 0.65rem !important;
+      }
+      #pbi-remanentes-body,
+      #pbi-inst-dia-body,
+      #pbi-inst-mes-body,
+      #pbi-ventas-proyecto-dia-body {
+        justify-content: flex-start !important;
+        padding-bottom: 0.45rem !important;
+        -webkit-overflow-scrolling: touch;
+      }
+      .pbi-matrix-table {
+        font-size: 0.72rem !important;
+      }
+      .pbi-matrix-table th,
+      .pbi-matrix-table td {
+        padding: 0.3rem 0.4rem !important;
+      }
+      .modal-overlay {
+        padding: 0.6rem !important;
+        align-items: center !important;
+      }
+      .modal-overlay > div {
+        width: 95vw !important;
+        max-width: 95vw !important;
+        max-height: 92dvh !important;
+        overflow-y: auto !important;
+        -webkit-overflow-scrolling: touch;
+      }
+    }
+
+    @media (max-width: 480px) {
+      .kpi-row-salesland {
+        grid-template-columns: 1fr !important;
+      }
+      .header-utility-actions .btn-action {
+        flex: 1 1 calc(50% - 0.38rem);
+      }
+      .pbi-view-pills {
+        grid-template-columns: 1fr !important;
+      }
+      .pbi-hbar-row {
+        grid-template-columns: 104px 1fr 28px !important;
+        gap: 0.38rem !important;
+        font-size: 0.68rem !important;
+      }
+      .filter-box-card.supervisor-card {
+        grid-column: 1 / -1 !important;
+      }
+      #pymes-inline-exec-review .pymes-exec-review-head > div {
+        width: 100% !important;
+        justify-content: space-between !important;
+      }
+      #pymes-inline-exec-review a {
+        width: 100% !important;
+        justify-content: center !important;
+      }
+      .pymes-tmode-btn {
+        flex: 1 !important;
+        padding: 0.38rem 0.35rem !important;
+      }
+    }
     /* === PYMES RESPONSIVE MOBILE & DESKTOP SUITE END === */
   </style>
 
@@ -5084,6 +5327,7 @@
 
       async verifyServerSession() {
         const hasLocalSso = this._checkLocalSsoFallback();
+        let serverResponded = false;
         try {
           const res = await fetch('/api/auth/session', {
             method: 'GET',
@@ -5092,25 +5336,34 @@
             cache: 'no-store'
           });
           if (res.ok) {
-            const data = await res.json();
-            if (data && data.authenticated) {
-              const role = data.role === 'admin' ? 'admin' : 'supervisor';
-              this._sessionState = {
-                authenticated: true,
-                role,
-                username: String(data.username || ''),
-                name: String(data.name || ''),
-                permissions: data.permissions || null
-              };
-              this._syncBrowserSsoState(role, true);
-              if (window.App) {
-                window.App.userRole = role;
-                window.App.supervisorName = '';
+            const ct = String(res.headers.get('content-type') || '').toLowerCase();
+            if (ct.includes('application/json')) {
+              serverResponded = true;
+              const data = await res.json();
+              if (data && data.authenticated) {
+                const role = data.role === 'admin' ? 'admin' : 'supervisor';
+                this._sessionState = {
+                  authenticated: true,
+                  role,
+                  username: String(data.username || ''),
+                  name: String(data.name || ''),
+                  permissions: data.permissions || null
+                };
+                this._syncBrowserSsoState(role, true);
+                if (window.App) {
+                  window.App.userRole = role;
+                  window.App.supervisorName = '';
+                }
+                return true;
               }
-              return true;
             }
           }
         } catch (err) {}
+        if (serverResponded) {
+          this._clearBrowserSsoState();
+          this._sessionState.authenticated = false;
+          return false;
+        }
         if (hasLocalSso) {
           if (window.App) {
             window.App.userRole = this._sessionState.role;
@@ -5675,7 +5928,7 @@
               <polyline points="12 6 12 12 16 14"></polyline>
             </svg>
             <span class="update-label">Última actualización:</span>
-            <strong class="update-timestamp" id="last-update-timestamp">08/12/2026 12:29 PM</strong>
+            <strong class="update-timestamp" id="last-update-timestamp">14/12/2026 12:49 PM</strong>
           </div>
         </div>
       </div>
@@ -5939,32 +6192,33 @@
             <span class="hud-led" id="kpi-meta-led"></span>
             <span class="hud-code" style="font-size:0.82rem; font-weight:800; letter-spacing:0;">Meta</span>
           </div>
-          <div class="hud-icon-badge">
-            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+          <div class="hud-icon-badge" id="kpi-meta-icon-badge" style="width:auto; padding:0 0.55rem; gap:0.35rem; min-width:36px;" title="Porcentaje alcanzado hacia la meta">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
               <circle cx="12" cy="12" r="10"/>
               <circle cx="12" cy="12" r="6"/>
-              <circle cx="12" cy="2"/>
+              <circle cx="12" cy="12" r="2"/>
             </svg>
+            <span id="kpi-meta-icon-pct" style="font-size:0.74rem; font-weight:800; letter-spacing:-0.01em; color:#0284c7;">0%</span>
           </div>
         </div>
         <div class="hud-card-body">
           <div class="hud-big-num" id="kpi-meta-num">—</div>
           <div class="hud-sub-label">
             <span id="kpi-meta-subtext">Instalaciones</span>
-            <span style="color:#0284c7; font-weight:700;" id="kpi-meta-pct-base">100%</span>
+            <span style="color:#0284c7; font-weight:700;" id="kpi-meta-pct-base">0% alcanzado</span>
           </div>
         </div>
-        <div class="hud-equalizer" id="kpi-meta-equalizer">
-          <div class="hud-equalizer-seg active-cyan"></div>
-          <div class="hud-equalizer-seg active-cyan"></div>
-          <div class="hud-equalizer-seg active-cyan"></div>
-          <div class="hud-equalizer-seg active-cyan"></div>
-          <div class="hud-equalizer-seg active-cyan"></div>
-          <div class="hud-equalizer-seg active-cyan"></div>
-          <div class="hud-equalizer-seg active-cyan"></div>
-          <div class="hud-equalizer-seg active-cyan"></div>
-          <div class="hud-equalizer-seg active-cyan"></div>
-          <div class="hud-equalizer-seg active-cyan"></div>
+        <div class="hud-equalizer" id="kpi-meta-equalizer" title="Avance hacia la meta">
+          <div class="hud-equalizer-seg"></div>
+          <div class="hud-equalizer-seg"></div>
+          <div class="hud-equalizer-seg"></div>
+          <div class="hud-equalizer-seg"></div>
+          <div class="hud-equalizer-seg"></div>
+          <div class="hud-equalizer-seg"></div>
+          <div class="hud-equalizer-seg"></div>
+          <div class="hud-equalizer-seg"></div>
+          <div class="hud-equalizer-seg"></div>
+          <div class="hud-equalizer-seg"></div>
         </div>
         <div class="hud-card-footer">
           <span class="hud-pill hud-pill-cyan">🎯 <span id="kpi-meta-pill-text">Meta Mensual</span></span>
@@ -7872,13 +8126,13 @@
         </div>
         <div style="display:flex; justify-content:space-between; align-items:center; font-size:0.83rem; border-top:1px dashed var(--border-card, #e2e8f0); padding-top:0.6rem;">
           <div style="display:flex; align-items:center; gap:0.45rem;">
-            <span>🏢</span> <strong>Célula Pymes #1 (data_p1.js?v=20261208122926)</strong>
+            <span>🏢</span> <strong>Célula Pymes #1 (data_p1.js?v=20261214124933)</strong>
           </div>
           <span id="sync-status-prepago" style="color:var(--text-muted); font-size:0.75rem; font-weight:600;">Sincronizado</span>
         </div>
         <div style="display:flex; justify-content:space-between; align-items:center; font-size:0.83rem; border-top:1px dashed var(--border-card, #e2e8f0); padding-top:0.6rem;">
           <div style="display:flex; align-items:center; gap:0.45rem;">
-            <span>🏬</span> <strong>Célula Pymes #2 (data_p2.js?v=20261208122926)</strong>
+            <span>🏬</span> <strong>Célula Pymes #2 (data_p2.js?v=20261214124933)</strong>
           </div>
           <span id="sync-status-p2" style="color:var(--text-muted); font-size:0.75rem; font-weight:600;">Sincronizado</span>
         </div>
@@ -8144,11 +8398,11 @@
   </div>
 
   <!-- DATASETS EXTERNOS (generados por actualizar_datos.py) -->
-  <script src="data_p1.js?v=20261208122926" id="data-p1-script"></script>
-  <script src="data_p2.js?v=20261208122926" id="data-p2-script"></script>
+  <script src="data_p1.js?v=20261214124933" id="data-p1-script"></script>
+  <script src="data_p2.js?v=20261214124933" id="data-p2-script"></script>
   <script>
     if (!window.RAW_DATASET) {
-      console.error("No se pudo cargar data_p1.js?v=20261208122926: verifica que este junto a index.html");
+      console.error("No se pudo cargar data_p1.js?v=20261214124933: verifica que este junto a index.html");
       window.RAW_DATASET = [];
     }
     if (!window.RAW_DATASET_P2) window.RAW_DATASET_P2 = [];
@@ -8157,7 +8411,7 @@
   <!-- CLIENT SCRIPT -->
   <script>
     // Embedded dataset of 110,586 records (Pymes #1) y 77,030 registros (Pymes #2)
-    window.LAST_DATA_UPDATE = "08/12/2026 12:29 PM";
+    window.LAST_DATA_UPDATE = "14/12/2026 12:49 PM";
     window.CUSTOM_TARGETS_CONFIG = {"P1":{"Enero":{"Doble Play":70,"One Play":45,"Triple Play":25,"Full Claro":25,"Pospago":5,"Empresas":5},"Febrero":{"Doble Play":70,"One Play":45,"Triple Play":25,"Full Claro":25,"Pospago":5,"Empresas":5},"Marzo":{"Doble Play":70,"One Play":45,"Triple Play":25,"Full Claro":25,"Pospago":5,"Empresas":5},"Abril":{"Doble Play":70,"One Play":45,"Triple Play":25,"Full Claro":25,"Pospago":5,"Empresas":5},"Mayo":{"Doble Play":70,"One Play":45,"Triple Play":25,"Full Claro":25,"Pospago":5,"Empresas":5},"Junio":{"Doble Play":70,"One Play":45,"Triple Play":25,"Full Claro":25,"Pospago":5,"Empresas":5},"Julio":{"Doble Play":70,"One Play":45,"Triple Play":25,"Full Claro":25,"Pospago":5,"Empresas":5},"Agosto":{"Doble Play":70,"One Play":45,"Triple Play":25,"Full Claro":25,"Pospago":5,"Empresas":5},"Septiembre":{"Doble Play":70,"One Play":45,"Triple Play":25,"Full Claro":25,"Pospago":5,"Empresas":5},"Octubre":{"Doble Play":70,"One Play":45,"Triple Play":25,"Full Claro":25,"Pospago":5,"Empresas":5},"Noviembre":{"Doble Play":50,"One Play":30,"Triple Play":20,"Full Claro":15,"Pospago":5,"Empresas":5},"Diciembre":{"Doble Play":70,"One Play":45,"Triple Play":25,"Full Claro":25,"Pospago":5,"Empresas":5}},"P2":{"Enero":{"Doble Play":70,"One Play":45,"Triple Play":25,"Full Claro":25,"Pospago":5,"Empresas":5},"Febrero":{"Doble Play":70,"One Play":45,"Triple Play":25,"Full Claro":25,"Pospago":5,"Empresas":5},"Marzo":{"Doble Play":70,"One Play":45,"Triple Play":25,"Full Claro":25,"Pospago":5,"Empresas":5},"Abril":{"Doble Play":70,"One Play":45,"Triple Play":25,"Full Claro":25,"Pospago":5,"Empresas":5},"Mayo":{"Doble Play":70,"One Play":45,"Triple Play":25,"Full Claro":25,"Pospago":5,"Empresas":5},"Junio":{"Doble Play":70,"One Play":45,"Triple Play":25,"Full Claro":25,"Pospago":5,"Empresas":5},"Julio":{"Doble Play":70,"One Play":45,"Triple Play":25,"Full Claro":25,"Pospago":5,"Empresas":5},"Agosto":{"Doble Play":70,"One Play":45,"Triple Play":25,"Full Claro":25,"Pospago":5,"Empresas":5},"Septiembre":{"Doble Play":70,"One Play":45,"Triple Play":25,"Full Claro":25,"Pospago":5,"Empresas":5},"Octubre":{"Doble Play":70,"One Play":45,"Triple Play":25,"Full Claro":25,"Pospago":5,"Empresas":5},"Noviembre":{"Doble Play":50,"One Play":30,"Triple Play":20,"Full Claro":15,"Pospago":5,"Empresas":5},"Diciembre":{"Doble Play":70,"One Play":45,"Triple Play":25,"Full Claro":25,"Pospago":5,"Empresas":5}},"SELLER":{"Enero":15,"Febrero":15,"Marzo":15,"Abril":15,"Mayo":15,"Junio":15,"Julio":15,"Agosto":15,"Septiembre":15,"Octubre":15,"Noviembre":15,"Diciembre":15},"updatedAt":"2026-11-05T14:45:00.000Z"};
 
     // ======================================================================
@@ -8212,54 +8466,288 @@
       return new Date(y, mIdx + 1, 0).getDate();
     }
 
-    function computePeriodProjection(curVentas, curYear, curMonthName, filterDia) {
-      const sales = Number(curVentas) || 0;
-      if (!curMonthName || curMonthName === 'all' || String(curMonthName).includes(',')) {
-        const activeMonths = typeof getActiveMonthsInSelection === 'function' ? getActiveMonthsInSelection().length : 12;
-        const totalDaysEst = Math.max(1, activeMonths * 30);
-        return {
-          projected: sales,
-          elapsedDays: totalDaysEst,
-          totalDays: totalDaysEst,
-          dailyRate: sales / totalDaysEst,
-          isInProgress: false,
-          isClosed: true,
-          pillLabel: 'Acumulado Anual'
-        };
+    // ======================================================================
+    // 📅 CALENDARIO LABORAL OPERATIVO PYMES (LUNES A SÁBADO SIN FERIADOS CR)
+    // Regla permanente: se excluyen domingos y feriados oficiales de Costa Rica
+    // ======================================================================
+    const _crHolidaysCache = {};
+
+    function getEasterSundayDate(year) {
+      const a = year % 19;
+      const b = Math.floor(year / 100);
+      const c = year % 100;
+      const d = Math.floor(b / 4);
+      const e = b % 4;
+      const f = Math.floor((b + 8) / 25);
+      const g = Math.floor((b - f + 1) / 3);
+      const h = (19 * a + b - d - g + 15) % 30;
+      const i = Math.floor(c / 4);
+      const k = c % 4;
+      const l = (32 + 2 * e + 2 * i - h - k) % 7;
+      const m = Math.floor((a + 11 * h + 22 * l) / 451);
+      const month = Math.floor((h + l - 7 * m + 114) / 31); // 3=Mar, 4=Abr
+      const day = ((h + l - 7 * m + 114) % 31) + 1;
+      return new Date(year, month - 1, day);
+    }
+
+    function getCostaRicaHolidaysForYear(year) {
+      const y = parseInt(year, 10) || new Date().getFullYear();
+      if (_crHolidaysCache[y]) return _crHolidaysCache[y];
+      const pad = n => String(n).padStart(2, '0');
+      const keyOf = dt => `${dt.getFullYear()}-${pad(dt.getMonth() + 1)}-${pad(dt.getDate())}`;
+      const easter = getEasterSundayDate(y);
+      const juevesSanto = new Date(easter.getFullYear(), easter.getMonth(), easter.getDate() - 3);
+      const viernesSanto = new Date(easter.getFullYear(), easter.getMonth(), easter.getDate() - 2);
+      const map = {
+        [`${y}-01-01`]: 'Año Nuevo',
+        [keyOf(juevesSanto)]: 'Jueves Santo',
+        [keyOf(viernesSanto)]: 'Viernes Santo',
+        [`${y}-04-11`]: 'Día de Juan Santamaría',
+        [`${y}-05-01`]: 'Día del Trabajador',
+        [`${y}-07-25`]: 'Anexión de Nicoya',
+        [`${y}-08-02`]: 'Virgen de los Ángeles',
+        [`${y}-08-15`]: 'Día de la Madre',
+        [`${y}-08-31`]: 'Día de la Persona Negra',
+        [`${y}-09-15`]: 'Día de la Independencia',
+        [`${y}-12-01`]: 'Abolición del Ejército',
+        [`${y}-12-25`]: 'Navidad'
+      };
+      _crHolidaysCache[y] = map;
+      return map;
+    }
+
+    function getWorkingDaysInMonth(yearNum, monthName, upToDay) {
+      const y = parseInt(yearNum, 10) || new Date().getFullYear();
+      const mIdx = MONTHS.findIndex(m => m.toLowerCase() === String(monthName || '').toLowerCase());
+      if (mIdx < 0) {
+        return { totalWorkdays: 25, elapsedWorkdays: 25, holidaysRemoved: 0, holidaysNames: [] };
       }
-      const y = parseInt(curYear, 10) || new Date().getFullYear();
-      const mIdx = MONTHS.findIndex(m => m.toLowerCase() === String(curMonthName).toLowerCase());
-      const totalDays = getDaysInCalendarMonth(y, curMonthName);
+      const calDays = new Date(y, mIdx + 1, 0).getDate();
+      const maxDay = (upToDay !== undefined && upToDay !== null) ? Math.max(0, Math.min(calDays, parseInt(upToDay, 10) || 0)) : calDays;
+      const holidays = getCostaRicaHolidaysForYear(y);
+      const pad = n => String(n).padStart(2, '0');
+      const mPad = pad(mIdx + 1);
+
+      let totalWorkdays = 0;
+      let elapsedWorkdays = 0;
+      let holidaysRemoved = 0;
+      const holidaysNames = [];
+
+      for (let d = 1; d <= calDays; d++) {
+        const dow = new Date(y, mIdx, d).getDay(); // 0=Dom, 1=Lun..6=Sáb
+        if (dow === 0) continue; // Proyecto opera Lunes a Sábado (excluir domingos)
+        const iso = `${y}-${mPad}-${pad(d)}`;
+        if (holidays[iso]) {
+          holidaysRemoved++;
+          holidaysNames.push(`${d} ${MONTHS[mIdx].slice(0, 3)} (${holidays[iso]})`);
+          continue; // Excluir feriados oficiales del mes
+        }
+        totalWorkdays++;
+        if (d <= maxDay) elapsedWorkdays++;
+      }
+
+      return {
+        totalWorkdays: Math.max(1, totalWorkdays),
+        elapsedWorkdays,
+        holidaysRemoved,
+        holidaysNames
+      };
+    }
+
+    function updateMetaProgressCard(curVentas, metaQuota, projInfo) {
+      const sales = Number(curVentas) || 0;
+      const meta = Number(metaQuota) || 0;
+      const achievedPct = meta > 0 ? (sales / meta) * 100 : 0;
+      const achievedClamped = Math.min(100, Math.max(0, achievedPct));
+      const achievedStr = achievedPct.toFixed(1) + '%';
+
+      const iconPctEl = document.getElementById('kpi-meta-icon-pct');
+      if (iconPctEl) {
+        iconPctEl.innerText = meta > 0 ? achievedStr : '0%';
+        iconPctEl.style.color = achievedPct >= 100 ? '#10b981' : (achievedPct >= 60 ? '#0284c7' : '#38bdf8');
+      }
+      const iconBadge = document.getElementById('kpi-meta-icon-badge');
+      if (iconBadge) {
+        iconBadge.title = meta > 0
+          ? `${achievedStr} alcanzado (${sales.toLocaleString()} de ${meta.toLocaleString()} instalaciones)`
+          : 'Sin meta configurada';
+      }
+
+      const pctBaseEl = document.getElementById('kpi-meta-pct-base');
+      if (pctBaseEl) {
+        pctBaseEl.innerText = meta > 0 ? `${achievedStr} alcanzado` : '0% alcanzado';
+        pctBaseEl.style.color = achievedPct >= 100 ? '#10b981' : '#0284c7';
+      }
+
+      const metaSubEl = document.getElementById('kpi-meta-subtext');
+      if (metaSubEl) {
+        if (meta > 0 && projInfo && projInfo.totalDays > 0) {
+          const holNote = projInfo.holidaysRemoved > 0 ? ` (-${projInfo.holidaysRemoved} fer.)` : '';
+          metaSubEl.innerText = `${sales.toLocaleString()} / ${meta.toLocaleString()} • ${projInfo.totalDays} d.h.${holNote}`;
+        } else {
+          metaSubEl.innerText = meta > 0 ? `${sales.toLocaleString()} / ${meta.toLocaleString()} inst.` : 'Cuota mensual';
+        }
+      }
+
+      // Barras azules dinámicas proporcionales al % alcanzado de la meta (con llenado fraccional suave)
+      const eqEl = document.getElementById('kpi-meta-equalizer');
+      if (eqEl) {
+        eqEl.title = meta > 0
+          ? `Avance hacia la meta: ${achievedStr} (${sales.toLocaleString()} / ${meta.toLocaleString()})`
+          : 'Sin meta configurada';
+        const segs = eqEl.querySelectorAll('.hud-equalizer-seg');
+        const totalSegs = segs.length || 10;
+        const exactFilled = (achievedClamped / 100) * totalSegs;
+        const fullSegs = Math.floor(exactFilled);
+        const partialFrac = Math.round((exactFilled - fullSegs) * 100);
+        const isDark = document.documentElement.getAttribute('data-theme') !== 'light';
+        const trackBg = isDark ? 'rgba(255, 255, 255, 0.1)' : 'rgba(148, 163, 184, 0.25)';
+
+        segs.forEach((seg, idx) => {
+          seg.style.background = '';
+          if (idx < fullSegs) {
+            seg.className = 'hud-equalizer-seg active-cyan';
+          } else if (idx === fullSegs && partialFrac > 0 && sales > 0) {
+            seg.className = 'hud-equalizer-seg';
+            seg.style.background = `linear-gradient(90deg, #0284c7 ${partialFrac}%, ${trackBg} ${partialFrac}%)`;
+          } else {
+            seg.className = 'hud-equalizer-seg';
+          }
+        });
+      }
+    }
+
+    function getMonthDataCutoffDay(yearNum, monthName) {
+      const now = new Date();
+      const y = parseInt(yearNum, 10) || now.getFullYear();
+      const mLower = String(monthName || '').toLowerCase();
+      const pool = ((window.App && Array.isArray(window.App.dataP1)) ? window.App.dataP1 : (window.RAW_DATASET || []))
+        .concat((window.App && Array.isArray(window.App.dataP2)) ? window.App.dataP2 : (window.RAW_DATASET_P2 || []));
+      let maxDay = 0;
+      for (let i = 0; i < pool.length; i++) {
+        const r = pool[i];
+        if (Number(r[1]) !== y) continue;
+        if (String(r[2] || '').toLowerCase() !== mLower) continue;
+        if (r[7] !== 'INSTALADA') continue;
+        const d = Number(r[20]) || (r[0] ? parseInt(String(r[0]).slice(8, 10), 10) : 0);
+        if (d > maxDay) maxDay = d;
+      }
+      const fallbackDay = Math.max(1, now.getDate() - 1);
+      if (maxDay > 0) return Math.min(now.getDate(), maxDay);
+      return fallbackDay;
+    }
+
+    function computePeriodProjection(curVentas, curYear, curMonthName, filterDia, metaQuota) {
+      const sales = Number(curVentas) || 0;
+      const meta = Number(metaQuota) || 0;
       const now = new Date();
       const nowY = now.getFullYear();
       const nowM = now.getMonth();
       const nowD = now.getDate();
 
+      if (!curMonthName || curMonthName === 'all' || String(curMonthName).includes(',')) {
+        // Calcular días hábiles L–S sin feriados para todos los pares (Año, Mes) activos en la selección
+        let totalWorkdays = 0;
+        let elapsedWorkdays = 0;
+        let holidaysRemoved = 0;
+        const pairs = new Set();
+        const yFilter = (window.App && window.App.filters && window.App.filters.anio) || String(curYear || nowY);
+
+        if (String(curMonthName).includes(',')) {
+          const yr = parseInt(curYear, 10) || nowY;
+          String(curMonthName).split(',').filter(Boolean).forEach(m => pairs.add(`${yr}|${getNormalizedTargetMonth(m)}`));
+        } else if (window.App && Array.isArray(window.App.data)) {
+          for (let i = 0; i < window.App.data.length; i++) {
+            const r = window.App.data[i];
+            if (yFilter !== 'all' && String(r[1]) !== String(yFilter)) continue;
+            if (r[1] && r[2]) pairs.add(`${r[1]}|${getNormalizedTargetMonth(r[2])}`);
+          }
+        }
+        if (pairs.size === 0) {
+          const lp = getLatestAvailablePeriod();
+          pairs.add(`${lp.anio}|${lp.mes}`);
+        }
+
+        pairs.forEach(pair => {
+          const [yStr, mStr] = pair.split('|');
+          const py = parseInt(yStr, 10) || nowY;
+          const pmIdx = MONTHS.findIndex(m => m.toLowerCase() === String(mStr).toLowerCase());
+          const cutD = (py === nowY && pmIdx === nowM) ? getMonthDataCutoffDay(py, mStr) : null;
+          const info = getWorkingDaysInMonth(py, mStr, cutD);
+          totalWorkdays += info.totalWorkdays;
+          holidaysRemoved += info.holidaysRemoved;
+          if (py < nowY || (py === nowY && pmIdx < nowM)) {
+            elapsedWorkdays += info.totalWorkdays;
+          } else if (py === nowY && pmIdx === nowM) {
+            elapsedWorkdays += Math.max(1, info.elapsedWorkdays);
+          }
+        });
+
+        totalWorkdays = Math.max(1, totalWorkdays);
+        const effElapsed = Math.max(1, Math.min(totalWorkdays, elapsedWorkdays || totalWorkdays));
+        const isInProgress = elapsedWorkdays > 0 && elapsedWorkdays < totalWorkdays;
+        const dailyRate = sales / effElapsed;
+        const projected = isInProgress ? Math.round(dailyRate * totalWorkdays) : sales;
+        const compliancePct = meta > 0 ? (sales / meta) * 100 : 0;
+
+        return {
+          projected,
+          elapsedDays: effElapsed,
+          totalDays: totalWorkdays,
+          cutoffDay: null,
+          holidaysRemoved,
+          dailyRate,
+          compliancePct,
+          metaAchievedPct: compliancePct,
+          isInProgress,
+          isClosed: !isInProgress,
+          pillLabel: isInProgress ? `Acum. L–S (${effElapsed}/${totalWorkdays} d.h.)` : `Acumulado (${totalWorkdays} d.h. L–S)`
+        };
+      }
+
+      const y = parseInt(curYear, 10) || nowY;
+      const mIdx = MONTHS.findIndex(m => m.toLowerCase() === String(curMonthName).toLowerCase());
+      const wdFull = getWorkingDaysInMonth(y, curMonthName, null);
+      const totalDays = wdFull.totalWorkdays;
+      const compliancePct = meta > 0 ? (sales / meta) * 100 : 0;
+
       if (filterDia && filterDia !== 'all') {
-        const dayNum = Math.max(1, Math.min(totalDays, parseInt(filterDia, 10) || 1));
-        const dailyRate = sales / dayNum;
+        const dayNum = Math.max(1, Math.min(getDaysInCalendarMonth(y, curMonthName), parseInt(filterDia, 10) || 1));
+        const dailyRate = sales;
         return {
           projected: Math.round(dailyRate * totalDays),
-          elapsedDays: dayNum,
+          elapsedDays: 1,
           totalDays,
+          cutoffDay: dayNum,
+          holidaysRemoved: wdFull.holidaysRemoved,
           dailyRate,
+          compliancePct,
+          metaAchievedPct: compliancePct,
           isInProgress: true,
           isClosed: false,
-          pillLabel: `Proy. Día ${dayNum}`
+          pillLabel: `Ritmo Día ${dayNum} (${totalDays} d.h. L–S)`
         };
       }
 
       if (y === nowY && mIdx === nowM) {
-        const elapsedDays = Math.max(1, Math.min(nowD, totalDays));
+        // Corte real del mes en curso: último día cerrado con ventas (ej. día 13 -> 10 días laborados de 25 en Dic 2026)
+        const cutoffDay = getMonthDataCutoffDay(y, curMonthName);
+        const wdElapsed = getWorkingDaysInMonth(y, curMonthName, cutoffDay);
+        const elapsedDays = Math.max(1, Math.min(totalDays, wdElapsed.elapsedWorkdays));
         const dailyRate = sales / elapsedDays;
+        const projected = Math.round(dailyRate * totalDays);
         return {
-          projected: Math.round(dailyRate * totalDays),
+          projected,
           elapsedDays,
           totalDays,
+          cutoffDay,
+          holidaysRemoved: wdFull.holidaysRemoved,
           dailyRate,
-          isInProgress: true,
-          isClosed: false,
-          pillLabel: `Run-Rate (${elapsedDays}/${totalDays} d)`
+          compliancePct,
+          metaAchievedPct: compliancePct,
+          isInProgress: elapsedDays < totalDays,
+          isClosed: elapsedDays >= totalDays,
+          pillLabel: `L–S sin feriados (${elapsedDays}/${totalDays} d.h.)`
         };
       }
 
@@ -8268,10 +8756,14 @@
           projected: sales,
           elapsedDays: 0,
           totalDays,
+          cutoffDay: null,
+          holidaysRemoved: wdFull.holidaysRemoved,
           dailyRate: 0,
+          compliancePct,
+          metaAchievedPct: compliancePct,
           isInProgress: false,
           isClosed: false,
-          pillLabel: 'Mes Futuro'
+          pillLabel: `Mes Futuro (${totalDays} d.h. L–S)`
         };
       }
 
@@ -8279,10 +8771,14 @@
         projected: sales,
         elapsedDays: totalDays,
         totalDays,
+        cutoffDay: null,
+        holidaysRemoved: wdFull.holidaysRemoved,
         dailyRate: sales / totalDays,
+        compliancePct,
+        metaAchievedPct: compliancePct,
         isInProgress: false,
         isClosed: true,
-        pillLabel: 'Mes Cerrado'
+        pillLabel: `Mes Cerrado (${totalDays} d.h. L–S)`
       };
     }
 
@@ -8406,7 +8902,8 @@
       try {
         const resp = await fetch('/api/save-targets', {
           method: 'POST',
-          headers: { 'Content-Type': 'application/json' },
+          credentials: 'same-origin',
+          headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
           body: JSON.stringify(payload)
         });
         if (resp && resp.ok) {
@@ -8414,10 +8911,13 @@
           if (data && data.config) {
             window.CUSTOM_TARGETS_CONFIG = data.config;
           }
-          return true;
+          return { ok: true };
         }
-      } catch (e) {}
-      return false;
+        const errData = resp ? await resp.json().catch(() => ({})) : {};
+        return { ok: false, error: errData.error || 'No se pudo persistir en servidor.' };
+      } catch (e) {
+        return { ok: false, offline: true };
+      }
     }
 
     async function syncServerTargetsOnLoad() {
@@ -8479,14 +8979,15 @@
       const latest = getLatestAvailablePeriod();
       if (!window.App || !Array.isArray(window.App.data)) return [latest.mes];
       const yFilter = (window.App.filters && window.App.filters.anio) || 'all';
-      const found = new Set();
+      const foundPairs = new Set();
       const data = window.App.data;
       for (let i = 0, len = data.length; i < len; i++) {
         const r = data[i];
         if (yFilter !== 'all' && String(r[1]) !== String(yFilter)) continue;
-        if (r[2]) found.add(getNormalizedTargetMonth(r[2]));
+        if (r[2]) foundPairs.add(`${r[1] || ''}|${getNormalizedTargetMonth(r[2])}`);
       }
-      return found.size > 0 ? Array.from(found) : [latest.mes];
+      if (foundPairs.size === 0) return [latest.mes];
+      return Array.from(foundPairs).map(pair => pair.split('|')[1]);
     }
 
     function getTotalTargetQuota(month) {
@@ -8546,7 +9047,7 @@
       filtered: [],
       theme: localStorage.getItem('salesland_theme') || 'dark',
       targetQuota: 0,
-      currentProject: localStorage.getItem('salesland_current_project') || 'P1',
+      currentProject: localStorage.getItem('salesland_pymes_current_project') || 'ALL',
       dirtyTabs: new Set(),
       filters: {
         anio: _savedAnio,
@@ -8883,9 +9384,22 @@
           const normTipo = sLow.includes('full claro') ? 'Full Claro' : (sLow.includes('doble play') ? 'Doble Play' : (sLow.includes('triple play') ? 'Triple Play' : (sLow.includes('pospago') ? 'Pospago' : (sLow.includes('empresa') ? 'Empresas' : 'One Play'))));
           const mesAct = String(r[14] || r[0] || 'Noviembre').trim();
           const anio = parseInt(r[15], 10) || 2026;
-          const diaNum = Math.max(1, Math.min(31, parseInt(r[24], 10) || 1));
+          let diaNum = Math.max(1, Math.min(31, parseInt(r[24], 10) || 1));
+          const rawFi = r[11];
+          let dtInst = null;
+          if (rawFi instanceof Date && !isNaN(rawFi)) {
+            dtInst = rawFi;
+          } else if (typeof rawFi === 'number' && rawFi >= 30000 && rawFi <= 65000) {
+            dtInst = new Date(Math.round((rawFi - 25569) * 86400 * 1000));
+          }
           const mNums = { enero:'01', febrero:'02', marzo:'03', abril:'04', mayo:'05', junio:'06', julio:'07', agosto:'08', septiembre:'09', setiembre:'09', octubre:'10', noviembre:'11', diciembre:'12' };
           const mPad = mNums[mesAct.toLowerCase()] || '11';
+          const mNumInt = parseInt(mPad, 10);
+          if (estInst === 'INSTALADA' && dtInst) {
+            diaNum = (dtInst.getUTCMonth() + 1 === mNumInt) ? dtInst.getUTCDate() : 1;
+          }
+          const maxDay = new Date(anio, mNumInt, 0).getDate();
+          diaNum = Math.max(1, Math.min(maxDay, diaNum));
           const fechaStr = `${anio}-${mPad}-${String(diaNum).padStart(2, '0')}`;
           const grupo = String(r[23] || defaultGrupo).includes('2') ? 'Pymes #2' : defaultGrupo;
           const price = estCom === 'VENTA' ? (estPrices[normTipo.toLowerCase()] || 24900) : 0;
@@ -10002,33 +10516,40 @@
         });
       }
 
-      // Card 1 Equalizer & Subtext
-      updateEqualizer('kpi-meta-equalizer', meta > 0 ? 10 : 0, 'active-cyan');
-      const kpiMetaPctBase = document.getElementById('kpi-meta-pct-base');
-      if (kpiMetaPctBase) kpiMetaPctBase.innerText = meta > 0 ? '100%' : '0%';
+      // Card 1, 2 & 3: Motor canónico L–S sin feriados CR
+      const isAllMonths = (f.mes === 'all' || String(f.mes).includes(','));
+      const curMonth = !isAllMonths ? f.mes : getLatestAvailablePeriod().mes;
+      const curMonthLower = curMonth.toLowerCase();
+      const curYearNum = f.anio !== 'all' ? (parseInt(f.anio, 10) || parseInt(getLatestAvailablePeriod().anio, 10)) : (parseInt(getLatestAvailablePeriod().anio, 10) || 2026);
+      const filterDia = (f.dia && f.dia !== 'all') ? f.dia : null;
+      const projInfo = computePeriodProjection(currentVentas, curYearNum, f.mes, filterDia, meta);
+
+      // Card 1 Equalizer azul dinámico + % alcanzado en ícono y barra de Meta
+      updateMetaProgressCard(currentVentas, meta, projInfo);
       const kpiMetaPillText = document.getElementById('kpi-meta-pill-text');
       if (kpiMetaPillText) kpiMetaPillText.innerText = f.mes !== 'all' ? `Meta ${f.mes}` : 'Meta Acumulada';
       const kpiMetaTagRight = document.getElementById('kpi-meta-tag-right');
       if (kpiMetaTagRight) kpiMetaTagRight.innerText = App.currentProject === 'ALL' ? 'Consolidado (#1 + #2)' : (App.currentProject === 'P2' ? 'Pymes #2' : 'Pymes #1');
 
-      // Card 2: Cumplimiento de meta del proyecto
-      const cumpPct = meta > 0 ? ((currentVentas / meta) * 100).toFixed(1) : '0';
+      // Card 2: Cumplimiento de meta (Ventas / Meta exacto, alineado 100% con Power BI)
+      const cumpValNum = meta > 0 ? ((currentVentas / meta) * 100) : 0;
+      const cumpPct = meta > 0 ? cumpValNum.toFixed(1) : '0';
       const kpiCump = document.getElementById('kpi-cump-num');
       const numVal = parseFloat(cumpPct);
       let cumpColorClass = 'active-rose';
       let cumpTextColor = '#e11d48';
-      let cumpStatusText = 'Bajo Cuota';
+      let cumpStatusText = 'Alerta Baja';
       let cumpPillClass = 'hud-pill-danger';
 
-      if (meta > 0 && numVal >= 60) {
+      if (meta > 0 && numVal >= 80) {
         cumpColorClass = 'active-emerald';
         cumpTextColor = '#059669';
-        cumpStatusText = 'Ritmo Óptimo';
+        cumpStatusText = numVal >= 100 ? 'Meta Superada' : 'En Meta';
         cumpPillClass = 'hud-pill-emerald';
-      } else if (meta > 0 && numVal >= 40) {
+      } else if (meta > 0 && numVal >= 50) {
         cumpColorClass = 'active-amber';
         cumpTextColor = '#d97706';
-        cumpStatusText = 'Ritmo Medio';
+        cumpStatusText = 'En Progreso';
         cumpPillClass = 'hud-pill-amber';
       }
 
@@ -10050,7 +10571,7 @@
       if (kpiCumpIcon) kpiCumpIcon.style.color = cumpTextColor;
 
       const kpiCumpEjec = document.getElementById('kpi-cump-ejecutadas');
-      if (kpiCumpEjec) kpiCumpEjec.innerText = `${currentVentas.toLocaleString()} ejecutadas`;
+      if (kpiCumpEjec) kpiCumpEjec.innerText = `${currentVentas.toLocaleString()} instaladas`;
 
       const kpiCumpSub = document.getElementById('kpi-cump-subtext');
       if (kpiCumpSub) {
@@ -10071,14 +10592,15 @@
       const kpiCumpStatus = document.getElementById('kpi-cump-status');
       if (kpiCumpStatus) kpiCumpStatus.innerText = cumpStatusText;
       const kpiCumpRatio = document.getElementById('kpi-cump-ratio');
-      if (kpiCumpRatio) kpiCumpRatio.innerText = meta > 0 ? `${currentVentas.toLocaleString()} / ${meta.toLocaleString()}` : `${currentVentas.toLocaleString()} ventas`;
+      if (kpiCumpRatio) {
+        kpiCumpRatio.innerText = meta > 0
+          ? `${currentVentas.toLocaleString()} / ${meta.toLocaleString()}`
+          : `${currentVentas.toLocaleString()} ventas`;
+      }
 
-      // Card 3, 4 & 5: Canonical Projection, YoY, and MoM computation
-      const isAllMonths = (f.mes === 'all' || String(f.mes).includes(','));
-      const curMonth = !isAllMonths ? f.mes : getLatestAvailablePeriod().mes;
-      const curMonthLower = curMonth.toLowerCase();
-      const curYearNum = f.anio !== 'all' ? (parseInt(f.anio, 10) || parseInt(getLatestAvailablePeriod().anio, 10)) : (parseInt(getLatestAvailablePeriod().anio, 10) || 2026);
+      // Card 4 & 5: YoY and MoM computation (con corte MTD día <= cutoffDay cuando el mes está en curso)
       const targetYoyYear = curYearNum - 1;
+      const mtdCutoff = (!isAllMonths && !filterDia && projInfo.isInProgress && projInfo.cutoffDay) ? projInfo.cutoffDay : null;
 
       const mIdx = MONTHS.findIndex(m => m.toLowerCase() === curMonthLower);
       let prevYear = curYearNum;
@@ -10089,7 +10611,6 @@
       }
       const prevMonthNameLower = (MONTHS[prevMIdx] || 'Noviembre').toLowerCase();
 
-      const filterDia = (f.dia && f.dia !== 'all') ? f.dia : null;
       const filterCanal = f.canal !== 'all' ? f.canal : null;
       const filterServ = f.servicio !== 'all' ? f.servicio : null;
       const filterSup = f.supervisor !== 'all' ? f.supervisor : null;
@@ -10115,12 +10636,15 @@
         if (filterServ && !matchesServiceFilter(r[9], filterServ)) continue;
         if (filterSup && r[12] !== filterSup) continue;
         if (filterDia && (!r[0] || r[0].slice(8, 10) !== filterDia)) continue;
+        if (mtdCutoff) {
+          const rDay = Number(r[20]) || (r[0] ? parseInt(String(r[0]).slice(8, 10), 10) : 1);
+          if (rDay > mtdCutoff) continue;
+        }
 
         if (isYoyPeriod) yoySales++;
         if (isMomPeriod) momSales++;
       }
 
-      const projInfo = computePeriodProjection(currentVentas, curYearNum, f.mes, filterDia);
       const proy = projInfo.projected;
       const kpiProy = document.getElementById('kpi-proy-num');
       if (kpiProy) kpiProy.innerText = proy.toLocaleString();
@@ -10131,12 +10655,12 @@
       if (meta > 0) {
         const pPct = ((proy / meta) * 100).toFixed(1);
         const pNum = parseFloat(pPct);
-        if (pNum >= 60) { proyColor = 'active-emerald'; proyTextColor = '#059669'; }
-        else if (pNum >= 40) { proyColor = 'active-amber'; proyTextColor = '#d97706'; }
+        if (pNum >= 90) { proyColor = 'active-emerald'; proyTextColor = '#059669'; }
+        else if (pNum >= 60) { proyColor = 'active-amber'; proyTextColor = '#d97706'; }
         else { proyColor = 'active-rose'; proyTextColor = '#e11d48'; }
         proySegs = Math.min(10, Math.round((pNum / 100) * 10));
         const kpiProySub = document.getElementById('kpi-proy-subtext');
-        if (kpiProySub) kpiProySub.innerHTML = `<span style="color:${proyTextColor}; font-weight:700;">${pNum >= 60 ? '▲' : '●'} ${pPct}%</span> de meta`;
+        if (kpiProySub) kpiProySub.innerHTML = `<span style="color:${proyTextColor}; font-weight:700;">${pNum >= 90 ? '▲' : '●'} ${pPct}%</span> de meta`;
       } else {
         const kpiProySub = document.getElementById('kpi-proy-subtext');
         if (kpiProySub) kpiProySub.innerText = 'Cierre est.';
@@ -10149,7 +10673,7 @@
       const kpiProyRate = document.getElementById('kpi-proy-rate');
       if (kpiProyRate) {
         const dailyRateStr = projInfo.dailyRate >= 10 ? Math.round(projInfo.dailyRate).toLocaleString() : projInfo.dailyRate.toFixed(1);
-        kpiProyRate.innerText = `~${dailyRateStr} / día`;
+        kpiProyRate.innerText = `~${dailyRateStr} / día hábil`;
       }
 
       // Update YoY Card
@@ -10273,6 +10797,11 @@
       const filterCanal = f.canal !== 'all' ? f.canal : null;
       const filterServ = f.servicio !== 'all' ? f.servicio : null;
       const filterSup = f.supervisor !== 'all' ? f.supervisor : null;
+      const periodProjRefEarly = computePeriodProjection(1, curYear, curMonth, filterDia);
+      const momMtdCutoff = (!isAllMonths && !filterDia && periodProjRefEarly.isInProgress && periodProjRefEarly.cutoffDay) ? periodProjRefEarly.cutoffDay : null;
+      if (periodLabel && momMtdCutoff) {
+        periodLabel.innerText = `${curMonth} ${curYear} vs ${prevMonth} ${prevYear} (corte día ${momMtdCutoff})${servTag}`;
+      }
 
       const data = App.data;
       for (let i = 0, len = data.length; i < len; i++) {
@@ -10283,10 +10812,10 @@
         const sMonthLower = String(r[2] || '').toLowerCase();
         const isCurPeriod = isAllMonths
           ? (f.anio === 'all' ? true : sYear === curYear)
-          : (sYear === curYear && sMonthLower === curMonthLower);
+          : (f.anio === 'all' ? (sMonthLower === curMonthLower) : (sYear === curYear && sMonthLower === curMonthLower));
         const isPrevPeriod = isAllMonths
           ? (f.anio !== 'all' && sYear === prevYear)
-          : (sYear === prevYear && sMonthLower === prevMonthLower);
+          : (f.anio !== 'all' && sYear === prevYear && sMonthLower === prevMonthLower);
 
         if (!isCurPeriod && !isPrevPeriod) continue;
 
@@ -10294,6 +10823,10 @@
         if (filterSup && r[12] !== filterSup) continue;
         if (filterServ && !matchesServiceFilter(r[9], filterServ)) continue;
         if (filterDia && (!r[0] || r[0].slice(8, 10) !== filterDia)) continue;
+        if (isPrevPeriod && momMtdCutoff) {
+          const rDay = Number(r[20]) || (r[0] ? parseInt(String(r[0]).slice(8, 10), 10) : 1);
+          if (rDay > momMtdCutoff) continue;
+        }
 
         const rawTipo = r[9];
         const sPrecio = r[6] || 0;
@@ -14312,7 +14845,7 @@
     };
 
 
-    window.showToast = function(msg, icon = '✓') {
+    window.showToast = function(msg, iconOrType = '✓') {
       let t = document.getElementById('salesland-toast-popup');
       if (!t) {
         t = document.createElement('div');
@@ -14320,14 +14853,17 @@
         t.style.cssText = 'position:fixed; bottom:24px; right:24px; z-index:999999; background:rgba(15,23,42,0.92); color:#fff; padding:0.65rem 1.15rem; border-radius:10px; font-weight:700; font-size:0.83rem; display:flex; align-items:center; gap:0.5rem; box-shadow:0 10px 30px rgba(0,0,0,0.35); border:1px solid rgba(56,189,248,0.3); backdrop-filter:blur(8px); transition:all 0.3s cubic-bezier(0.4,0,0.2,1); opacity:0; transform:translateY(15px); pointer-events:none; font-family:var(--font-brand);';
         document.body.appendChild(t);
       }
-      t.innerHTML = `<span>${icon}</span> <span>${escapeHtml(msg)}</span>`;
+      const typeMap = { success: '✅', error: '⚠️', warning: '⚠️', info: 'ℹ️' };
+      const resolvedIcon = typeMap[iconOrType] || iconOrType || '✓';
+      t.style.borderColor = (iconOrType === 'error' || iconOrType === 'warning') ? 'rgba(244,63,94,0.65)' : 'rgba(56,189,248,0.35)';
+      t.innerHTML = `<span>${escapeHtml(resolvedIcon)}</span> <span>${escapeHtml(msg)}</span>`;
       t.style.opacity = '1';
       t.style.transform = 'translateY(0)';
       clearTimeout(window._toastTimeout);
       window._toastTimeout = setTimeout(() => {
         t.style.opacity = '0';
         t.style.transform = 'translateY(15px)';
-      }, 2400);
+      }, 2800);
     };
 
     // 📋 COPY TO CLIPBOARD HELPER
@@ -14581,10 +15117,10 @@
         const servQuota = getTargetForService(App.filters.servicio, activeMonth);
         if (servQuota !== null && servQuota > 0) targetQuota = servQuota;
       }
-      const cumpPct = targetQuota > 0 ? ((totalVentas / targetQuota) * 100).toFixed(1) : '0.0';
-
-      // Canonical daily run-rate projection synchronized with period
-      const projected = computePeriodProjection(totalVentas, activeYear, activeMonth, App.filters.dia).projected;
+      // Canonical daily run-rate projection synchronized with L–S workdays excluding CR holidays
+      const execProjInfo = computePeriodProjection(totalVentas, activeYear, activeMonth, App.filters.dia, targetQuota);
+      const cumpPct = targetQuota > 0 ? execProjInfo.compliancePct.toFixed(1) : '0.0';
+      const projected = execProjInfo.projected;
 
       // Group by Pymes services
       const sMap = { 'PREPAGO': 0, 'PORTA PREPAGO': 0, 'POSPAGO': 0, 'HOGAR': 0 };
@@ -15255,7 +15791,7 @@
           saveServiceTargets(newServiceTargets, selectedMonth, selectedProj, applyAllMonths);
           saveSellerTargets(newSellerTarget, selectedMonth, applyAllMonths);
 
-          persistTargetsToServer({
+          const saveRes = await persistTargetsToServer({
             proj: selectedProj,
             month: selectedMonth,
             serviceTargets: newServiceTargets,
@@ -15268,7 +15804,13 @@
           applyAllFilters();
 
           const scopeTxt = applyAllMonths ? 'todos los meses' : selectedMonth;
-          showToast(`Metas de ${scopeTxt} (${selectedProj === 'P2' ? 'Pymes #2' : 'Pymes #1'}) guardadas permanentemente`, 'success');
+          if (saveRes && saveRes.ok) {
+            showToast(`Metas de ${scopeTxt} (${selectedProj === 'P2' ? 'Pymes #2' : 'Pymes #1'}) guardadas permanentemente`, 'success');
+          } else if (saveRes && saveRes.offline) {
+            showToast(`Metas de ${scopeTxt} aplicadas localmente (modo offline)`, 'info');
+          } else {
+            showToast((saveRes && saveRes.error) || 'Guardado local: inicia sesión Admin en el servidor para persistir metas.', 'warning');
+          }
         });
       }
 
@@ -16399,6 +16941,8 @@
   }
 
   .pbi-card {
+    min-width: 0;
+    max-width: 100%;
     background: rgba(11, 20, 40, 0.92);
     border: 1px solid rgba(56, 189, 248, 0.32);
     border-radius: 12px;
@@ -16565,8 +17109,8 @@
 
   window.renderPowerBiPymesSuite = function() {
     try {
-      const p1Raw = window.RAW_DATASET || [];
-      const p2Raw = window.RAW_DATASET_P2 || [];
+      const p1Raw = (window.App && Array.isArray(window.App.dataP1)) ? window.App.dataP1 : (window.RAW_DATASET || []);
+      const p2Raw = (window.App && Array.isArray(window.App.dataP2)) ? window.App.dataP2 : (window.RAW_DATASET_P2 || []);
       let basePool = [];
       const curProj = (window.App && window.App.currentProject) ? window.App.currentProject : 'ALL';
       if (curProj === 'P1') basePool = p1Raw;
@@ -16652,8 +17196,8 @@
       let metaP1Total = 0;
       let metaP2Total = 0;
       if (mesFilter === 'all') {
-        const distinctM = Array.from(new Set(yearPool.map(r => r[2]).filter(Boolean)));
-        const mList = distinctM.length ? distinctM : [getLatestAvailablePeriod().mes];
+        const distinctPairs = Array.from(new Set(yearPool.map(r => `${r[1] || ''}|${r[2] || ''}`).filter(p => !p.endsWith('|'))));
+        const mList = distinctPairs.length ? distinctPairs.map(p => p.split('|')[1]) : [getLatestAvailablePeriod().mes];
         mList.forEach(m => {
           metaQuota += getMonthQuota(m, curProj);
           metaP1Total += getMonthQuota(m, 'P1');
@@ -16680,48 +17224,20 @@
       }
       const elMeta = document.getElementById('kpi-meta-num');
       if (elMeta) elMeta.innerText = metaQuota.toLocaleString();
-      const elMetaSub = document.getElementById('kpi-meta-subtext');
-      if (elMetaSub) elMetaSub.innerText = 'Instalaciones';
       const elMetaTag = document.getElementById('kpi-meta-tag-right');
       if (elMetaTag) elMetaTag.innerText = supFilter !== 'all' ? `Equipo: ${supFilter.split(' ').slice(0, 2).join(' ')}` : (curProj === 'ALL' ? 'Consolidado (#1 + #2)' : (curProj === 'P2' ? 'Pymes #2' : 'Pymes #1'));
 
       const syncPbiEq = (eqId, activeBars, colorClass) => {
         const eq = document.getElementById(eqId);
         if (!eq) return;
-        const bars = eq.querySelectorAll('.eq-bar');
+        const bars = eq.querySelectorAll('.hud-equalizer-seg');
         bars.forEach((b, idx) => {
-          b.className = 'eq-bar' + (idx < activeBars && colorClass ? (' ' + colorClass) : '');
+          b.style.background = '';
+          b.className = 'hud-equalizer-seg' + (idx < activeBars && colorClass ? (' ' + colorClass) : '');
         });
       };
 
-      // KPI 2: Cump. De meta (1 decimal exacto alineado con tarjetas ejecutivas)
-      const cumpPctVal = metaQuota > 0 ? ((curVentas / metaQuota) * 100) : 0;
-      const cumpStr = cumpPctVal.toFixed(1);
-      const elCump = document.getElementById('kpi-cump-num');
-      if (elCump) {
-        elCump.innerText = cumpStr + ' %';
-      }
-      const elCumpEjec = document.getElementById('kpi-cump-ejecutadas');
-      if (elCumpEjec) elCumpEjec.innerText = `${curVentas.toLocaleString()} instaladas`;
-      const elCumpSub = document.getElementById('kpi-cump-subtext');
-      if (elCumpSub) {
-        elCumpSub.innerText = curVentas >= metaQuota ? '¡Meta lograda!' : `Faltan ${(metaQuota - curVentas).toLocaleString()}`;
-      }
-      const elCumpRatio = document.getElementById('kpi-cump-ratio');
-      if (elCumpRatio) elCumpRatio.innerText = `${curVentas.toLocaleString()} / ${metaQuota.toLocaleString()}`;
-      const cumpBars = Math.min(10, Math.max(0, Math.round(cumpPctVal / 10)));
-      const cumpTone = cumpPctVal >= 90 ? 'active-emerald' : (cumpPctVal >= 60 ? 'active-amber' : 'active-rose');
-      syncPbiEq('kpi-cump-equalizer', cumpBars, cumpTone);
-      const elCumpPill = document.getElementById('kpi-cump-pill');
-      const elCumpStatus = document.getElementById('kpi-cump-status');
-      if (elCumpPill && elCumpStatus) {
-        if (cumpPctVal >= 100) { elCumpPill.className = 'hud-pill-var positive'; elCumpStatus.innerText = 'Meta Superada'; }
-        else if (cumpPctVal >= 80) { elCumpPill.className = 'hud-pill-var positive'; elCumpStatus.innerText = 'En Meta'; }
-        else if (cumpPctVal >= 50) { elCumpPill.className = 'hud-pill-var neutral'; elCumpStatus.innerText = 'En Progreso'; }
-        else { elCumpPill.className = 'hud-pill-var negative'; elCumpStatus.innerText = 'Alerta Baja'; }
-      }
-
-      // KPI 3, 4 y 5: Proyección canónica, Variación Vs año anterior y Variación Vs Mes anterior
+      // KPI 1, 2, 3, 4 y 5: Motor canónico Lunes a Sábado sin feriados de Costa Rica
       const isAllMonthsPbi = (mesFilter === 'all' || String(mesFilter).includes(','));
       const primaryMonth = !isAllMonthsPbi
         ? allMonthsList.find(m => m.toLowerCase() === String(mesFilter).toLowerCase()) || getLatestAvailablePeriod().mes
@@ -16734,8 +17250,58 @@
       const targetYoyY = curY - 1;
       const prevY = mIdx > 0 ? curY : (curY - 1);
 
-      // KPI 3: Proyección (usando motor canónico por días calendario reales)
-      const projPbi = computePeriodProjection(curVentas, curY, mesFilter, diaFilter);
+      const projPbi = computePeriodProjection(curVentas, curY, mesFilter, diaFilter, metaQuota);
+
+      // KPI 1: Actualizar barras azules dinámicas y % alcanzado en ícono y barra de Meta
+      if (typeof updateMetaProgressCard === 'function') {
+        updateMetaProgressCard(curVentas, metaQuota, projPbi);
+      }
+
+      // KPI 2: Cump. De meta (Ventas / Meta exacto, 100% alineado con Power BI)
+      const cumpPctVal = metaQuota > 0 ? ((curVentas / metaQuota) * 100) : 0;
+      const cumpStr = cumpPctVal.toFixed(1);
+      const cumpTextCol = cumpPctVal >= 80 ? '#059669' : (cumpPctVal >= 50 ? '#d97706' : '#e11d48');
+      const elCump = document.getElementById('kpi-cump-num');
+      if (elCump) {
+        elCump.innerText = cumpStr + ' %';
+        elCump.style.color = metaQuota > 0 ? cumpTextCol : '';
+      }
+      const elCumpLed = document.getElementById('kpi-cump-led');
+      if (elCumpLed) elCumpLed.style.background = cumpTextCol;
+      const elCumpIcon = document.getElementById('kpi-cump-icon');
+      if (elCumpIcon) elCumpIcon.style.color = cumpTextCol;
+      const elCumpEjec = document.getElementById('kpi-cump-ejecutadas');
+      if (elCumpEjec) elCumpEjec.innerText = `${curVentas.toLocaleString()} instaladas`;
+      const elCumpSub = document.getElementById('kpi-cump-subtext');
+      if (elCumpSub) {
+        if (metaQuota > 0 && curVentas >= metaQuota) {
+          elCumpSub.innerText = '¡Meta lograda!';
+          elCumpSub.style.color = '#059669';
+        } else if (metaQuota > 0) {
+          elCumpSub.innerText = `Faltan ${(metaQuota - curVentas).toLocaleString()}`;
+          elCumpSub.style.color = cumpTextCol;
+        } else {
+          elCumpSub.innerText = 'Sin cuota';
+          elCumpSub.style.color = '';
+        }
+      }
+      const elCumpRatio = document.getElementById('kpi-cump-ratio');
+      if (elCumpRatio) {
+        elCumpRatio.innerText = `${curVentas.toLocaleString()} / ${metaQuota.toLocaleString()}`;
+      }
+      const cumpBars = Math.min(10, Math.max(0, Math.round(cumpPctVal / 10)));
+      const cumpTone = cumpPctVal >= 80 ? 'active-emerald' : (cumpPctVal >= 50 ? 'active-amber' : 'active-rose');
+      syncPbiEq('kpi-cump-equalizer', cumpBars, cumpTone);
+      const elCumpPill = document.getElementById('kpi-cump-pill');
+      const elCumpStatus = document.getElementById('kpi-cump-status');
+      if (elCumpPill && elCumpStatus) {
+        if (cumpPctVal >= 100) { elCumpPill.className = 'hud-pill-var positive'; elCumpStatus.innerText = 'Meta Superada'; }
+        else if (cumpPctVal >= 80) { elCumpPill.className = 'hud-pill-var positive'; elCumpStatus.innerText = 'En Meta'; }
+        else if (cumpPctVal >= 50) { elCumpPill.className = 'hud-pill-var neutral'; elCumpStatus.innerText = 'En Progreso'; }
+        else { elCumpPill.className = 'hud-pill-var negative'; elCumpStatus.innerText = 'Alerta Baja'; }
+      }
+
+      // KPI 3: Proyección (Lunes a Sábado sin feriados de Costa Rica, ej. 10/25 d.h. en Dic 2026)
       const proyVal = projPbi.projected;
       const elProy = document.getElementById('kpi-proy-num');
       if (elProy) elProy.innerText = proyVal.toLocaleString();
@@ -16743,8 +17309,8 @@
       const proyPctVal = metaQuota > 0 ? ((proyVal / metaQuota) * 100) : 0;
       if (elProySub && metaQuota > 0) {
         const proyPct = proyPctVal.toFixed(1);
-        const pCol = proyPctVal >= 60 ? '#10b981' : (proyPctVal >= 40 ? '#d97706' : '#e11d48');
-        elProySub.innerHTML = `<span style="color:${pCol}; font-weight:700;">${proyPctVal >= 60 ? '▲' : '●'} ${proyPct}% de meta</span>`;
+        const pCol = proyPctVal >= 90 ? '#10b981' : (proyPctVal >= 60 ? '#d97706' : '#e11d48');
+        elProySub.innerHTML = `<span style="color:${pCol}; font-weight:700;">${proyPctVal >= 90 ? '▲' : '●'} ${proyPct}% de meta</span>`;
       }
       syncPbiEq('kpi-proy-equalizer', Math.min(10, Math.max(0, Math.round(proyPctVal / 10))), proyPctVal >= 90 ? 'active-emerald' : (proyPctVal >= 60 ? 'active-amber' : 'active-rose'));
       const elProyPill = document.getElementById('kpi-proy-pill-text');
@@ -16752,10 +17318,14 @@
       const elProyRate = document.getElementById('kpi-proy-rate');
       if (elProyRate) {
         const rateTxt = projPbi.dailyRate >= 10 ? Math.round(projPbi.dailyRate).toLocaleString() : projPbi.dailyRate.toFixed(1);
-        elProyRate.innerText = `~${rateTxt} / día`;
+        elProyRate.innerText = `~${rateTxt} / día hábil`;
       }
 
-      // KPI 4: Variación Vs año anterior (Mismo período del año anterior donde Estado === 'INSTALADA')
+      // KPI 4: Variación Vs año anterior (Con corte MTD día <= cutoffDay cuando el mes está en curso; mes completo si está cerrado)
+      const mtdCutoffPbi = (!isAllMonthsPbi && diaFilter === 'all' && projPbi.isInProgress && projPbi.cutoffDay) ? projPbi.cutoffDay : null;
+      const curYearVentasForComp = (anioFilter === 'all')
+        ? installedPool.filter(r => Number(r[1]) === curY).length
+        : curVentas;
       const yoyPool = commonFilteredPool.filter(r => {
         if (Number(r[1]) !== targetYoyY) return false;
         if (!isAllMonthsPbi) {
@@ -16766,6 +17336,10 @@
           const d = Number(r[20]) || 1;
           return d === parseInt(diaFilter, 10);
         }
+        if (mtdCutoffPbi) {
+          const d = Number(r[20]) || (r[0] ? parseInt(String(r[0]).slice(8, 10), 10) : 1);
+          return d <= mtdCutoffPbi;
+        }
         return true;
       });
       const yoyCount = yoyPool.length;
@@ -16774,15 +17348,16 @@
       const elYoySub = document.getElementById('kpi-yoy-sub-delta');
       const elYoyBadge = document.getElementById('kpi-yoy-badge');
       const elYoyPeriod = document.getElementById('kpi-yoy-period');
+      const mtdTag = mtdCutoffPbi ? ` al día ${mtdCutoffPbi}` : '';
       if (elYoyPeriod) {
         elYoyPeriod.innerText = isAllMonthsPbi
-          ? (anioFilter === 'all' ? `Consolidado vs ${targetYoyY}` : `Año ${curY} (${curVentas}) vs Año ${targetYoyY} (${yoyCount})`)
-          : `${primaryMonth.slice(0, 3)} ${curY} (${curVentas}) vs ${primaryMonth.slice(0, 3)} ${targetYoyY} (${yoyCount})`;
+          ? `Año ${curY} (${curYearVentasForComp}) vs Año ${targetYoyY} (${yoyCount})`
+          : `${primaryMonth.slice(0, 3)} ${curY} (${curYearVentasForComp}) vs ${primaryMonth.slice(0, 3)} ${targetYoyY}${mtdTag} (${yoyCount})`;
       }
 
       if (elYoyVal) elYoyVal.innerText = yoyCount.toLocaleString();
       if (yoyCount > 0) {
-        const yDiffNum = ((curVentas - yoyCount) / yoyCount) * 100;
+        const yDiffNum = ((curYearVentasForComp - yoyCount) / yoyCount) * 100;
         const yDiffStr = (Math.abs(yDiffNum) < 0.05 ? '0' : (yDiffNum > 0 ? '+' : '') + yDiffNum.toFixed(1).replace('.', ','));
         const yIsPos = yDiffNum >= -0.04;
         const yArrow = yIsPos ? '⬆' : '⬇';
@@ -16804,7 +17379,7 @@
         syncPbiEq('kpi-yoy-equalizer', 0, '');
       }
 
-      // KPI 5: Variación Vs Mes anterior (Solo cuando hay un mes puntual seleccionado)
+      // KPI 5: Variación Vs Mes anterior (Con corte MTD día <= cutoffDay cuando el mes está en curso; mes completo si está cerrado)
       const momPool = !isAllMonthsPbi ? commonFilteredPool.filter(r => {
         if (Number(r[1]) !== prevY) return false;
         if (String(r[2] || '').toLowerCase() !== prevM.toLowerCase()) return false;
@@ -16812,6 +17387,10 @@
         if (diaFilter !== 'all') {
           const d = Number(r[20]) || 1;
           return d === parseInt(diaFilter, 10);
+        }
+        if (mtdCutoffPbi) {
+          const d = Number(r[20]) || (r[0] ? parseInt(String(r[0]).slice(8, 10), 10) : 1);
+          return d <= mtdCutoffPbi;
         }
         return true;
       }) : [];
@@ -16832,10 +17411,10 @@
         }
         syncPbiEq('kpi-mom-equalizer', 0, '');
       } else {
-        if (elMomPeriod) elMomPeriod.innerText = `${primaryMonth.slice(0, 3)} (${curVentas}) vs ${prevM.slice(0, 3)} (${momCount})`;
+        if (elMomPeriod) elMomPeriod.innerText = `${primaryMonth.slice(0, 3)} ${curY} (${curYearVentasForComp}) vs ${prevM.slice(0, 3)} ${prevY}${mtdTag} (${momCount})`;
         if (elMomVal) elMomVal.innerText = momCount.toLocaleString();
         if (momCount > 0) {
-          const mDiffNum = ((curVentas - momCount) / momCount) * 100;
+          const mDiffNum = ((curYearVentasForComp - momCount) / momCount) * 100;
           const mDiffStr = (Math.abs(mDiffNum) < 0.05 ? '0' : (mDiffNum > 0 ? '+' : '') + mDiffNum.toFixed(1).replace('.', ','));
           const mIsPos = mDiffNum >= -0.04;
           const mArrow = mIsPos ? '⬆' : '⬇';
