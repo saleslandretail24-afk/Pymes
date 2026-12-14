@@ -9,14 +9,14 @@
   <script>
     // Auto cache-buster and mobile role sanitizer
     (function() {
-      const LATEST_RELEASE = "20261105_r9_pbi_exact";
+      const LATEST_RELEASE = "20261214_r10_pbi_mobile";
       const currentVer = localStorage.getItem("salesland_release");
       if (currentVer !== LATEST_RELEASE) {
         localStorage.setItem("salesland_release", LATEST_RELEASE);
         localStorage.setItem("salesland_pymes_visual_option", "2");
         localStorage.setItem("salesland_theme", "dark");
-        localStorage.setItem("salesland_pymes_selected_mes", "Noviembre");
-        localStorage.setItem("salesland_pymes_selected_anio", "2026");
+        localStorage.removeItem("salesland_pymes_selected_mes");
+        localStorage.removeItem("salesland_pymes_selected_anio");
         Object.keys(localStorage).forEach(k => {
           if (k.startsWith("salesland_pymes_targets_") || k.startsWith("salesland_targets_")) {
             localStorage.removeItem(k);
@@ -4578,7 +4578,7 @@
     gap: 0.65rem !important;
   }
   .kpi-row-salesland > :nth-child(5) {
-    grid-column: span 2 !important;
+    grid-column: 1 / -1 !important;
   }
   .kpi-card {
     padding: 0.9rem !important;
@@ -5014,10 +5014,31 @@
         width: 100% !important;
         padding: 0.45rem 0.6rem !important;
       }
+      .filter-box-card.filter-servicio-card {
+        grid-column: auto !important;
+      }
+      .filter-box-card.supervisor-card {
+        grid-column: 1 / -1 !important;
+      }
       .filter-box-card select {
         width: 100% !important;
         min-height: 34px !important;
         font-size: 0.84rem !important;
+      }
+      #supervisor-mode-banner {
+        flex-direction: column !important;
+        align-items: stretch !important;
+        gap: 0.55rem !important;
+        padding: 0.7rem 0.85rem !important;
+      }
+      #supervisor-mode-banner > div {
+        font-size: 0.8rem !important;
+        line-height: 1.35 !important;
+      }
+      #btn-exit-supervisor-mode {
+        width: 100% !important;
+        justify-content: center !important;
+        padding: 0.5rem 0.8rem !important;
       }
       .top-stat-card {
         grid-column: 1 / -1 !important;
@@ -5044,6 +5065,9 @@
         grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
         gap: 0.65rem !important;
         margin-bottom: 1.15rem !important;
+      }
+      .kpi-row-salesland > * {
+        grid-column: auto !important;
       }
       .kpi-row-salesland .kpi-card-meta {
         grid-column: 1 / -1 !important;
@@ -5159,9 +5183,16 @@
       }
     }
 
-    @media (max-width: 480px) {
+    @media (max-width: 560px) {
       .kpi-row-salesland {
-        grid-template-columns: 1fr !important;
+        grid-template-columns: minmax(0, 1fr) !important;
+      }
+      .kpi-row-salesland > *,
+      .kpi-row-salesland .salesland-card,
+      .kpi-row-salesland .salesland-card:nth-child(5),
+      .kpi-row-salesland .kpi-card-meta {
+        grid-column: 1 / -1 !important;
+        width: 100% !important;
       }
       .header-utility-actions .btn-action {
         flex: 1 1 calc(50% - 0.38rem);
@@ -5928,7 +5959,7 @@
               <polyline points="12 6 12 12 16 14"></polyline>
             </svg>
             <span class="update-label">Última actualización:</span>
-            <strong class="update-timestamp" id="last-update-timestamp">14/12/2026 12:49 PM</strong>
+            <strong class="update-timestamp" id="last-update-timestamp">14/12/2026 01:08 PM</strong>
           </div>
         </div>
       </div>
@@ -8126,13 +8157,13 @@
         </div>
         <div style="display:flex; justify-content:space-between; align-items:center; font-size:0.83rem; border-top:1px dashed var(--border-card, #e2e8f0); padding-top:0.6rem;">
           <div style="display:flex; align-items:center; gap:0.45rem;">
-            <span>🏢</span> <strong>Célula Pymes #1 (data_p1.js?v=20261214124933)</strong>
+            <span>🏢</span> <strong>Célula Pymes #1 (data_p1.js?v=20261214130855)</strong>
           </div>
           <span id="sync-status-prepago" style="color:var(--text-muted); font-size:0.75rem; font-weight:600;">Sincronizado</span>
         </div>
         <div style="display:flex; justify-content:space-between; align-items:center; font-size:0.83rem; border-top:1px dashed var(--border-card, #e2e8f0); padding-top:0.6rem;">
           <div style="display:flex; align-items:center; gap:0.45rem;">
-            <span>🏬</span> <strong>Célula Pymes #2 (data_p2.js?v=20261214124933)</strong>
+            <span>🏬</span> <strong>Célula Pymes #2 (data_p2.js?v=20261214130855)</strong>
           </div>
           <span id="sync-status-p2" style="color:var(--text-muted); font-size:0.75rem; font-weight:600;">Sincronizado</span>
         </div>
@@ -8398,11 +8429,11 @@
   </div>
 
   <!-- DATASETS EXTERNOS (generados por actualizar_datos.py) -->
-  <script src="data_p1.js?v=20261214124933" id="data-p1-script"></script>
-  <script src="data_p2.js?v=20261214124933" id="data-p2-script"></script>
+  <script src="data_p1.js?v=20261214130855" id="data-p1-script"></script>
+  <script src="data_p2.js?v=20261214130855" id="data-p2-script"></script>
   <script>
     if (!window.RAW_DATASET) {
-      console.error("No se pudo cargar data_p1.js?v=20261214124933: verifica que este junto a index.html");
+      console.error("No se pudo cargar data_p1.js?v=20261214130855: verifica que este junto a index.html");
       window.RAW_DATASET = [];
     }
     if (!window.RAW_DATASET_P2) window.RAW_DATASET_P2 = [];
@@ -8411,7 +8442,7 @@
   <!-- CLIENT SCRIPT -->
   <script>
     // Embedded dataset of 110,586 records (Pymes #1) y 77,030 registros (Pymes #2)
-    window.LAST_DATA_UPDATE = "14/12/2026 12:49 PM";
+    window.LAST_DATA_UPDATE = "14/12/2026 01:08 PM";
     window.CUSTOM_TARGETS_CONFIG = {"P1":{"Enero":{"Doble Play":70,"One Play":45,"Triple Play":25,"Full Claro":25,"Pospago":5,"Empresas":5},"Febrero":{"Doble Play":70,"One Play":45,"Triple Play":25,"Full Claro":25,"Pospago":5,"Empresas":5},"Marzo":{"Doble Play":70,"One Play":45,"Triple Play":25,"Full Claro":25,"Pospago":5,"Empresas":5},"Abril":{"Doble Play":70,"One Play":45,"Triple Play":25,"Full Claro":25,"Pospago":5,"Empresas":5},"Mayo":{"Doble Play":70,"One Play":45,"Triple Play":25,"Full Claro":25,"Pospago":5,"Empresas":5},"Junio":{"Doble Play":70,"One Play":45,"Triple Play":25,"Full Claro":25,"Pospago":5,"Empresas":5},"Julio":{"Doble Play":70,"One Play":45,"Triple Play":25,"Full Claro":25,"Pospago":5,"Empresas":5},"Agosto":{"Doble Play":70,"One Play":45,"Triple Play":25,"Full Claro":25,"Pospago":5,"Empresas":5},"Septiembre":{"Doble Play":70,"One Play":45,"Triple Play":25,"Full Claro":25,"Pospago":5,"Empresas":5},"Octubre":{"Doble Play":70,"One Play":45,"Triple Play":25,"Full Claro":25,"Pospago":5,"Empresas":5},"Noviembre":{"Doble Play":50,"One Play":30,"Triple Play":20,"Full Claro":15,"Pospago":5,"Empresas":5},"Diciembre":{"Doble Play":70,"One Play":45,"Triple Play":25,"Full Claro":25,"Pospago":5,"Empresas":5}},"P2":{"Enero":{"Doble Play":70,"One Play":45,"Triple Play":25,"Full Claro":25,"Pospago":5,"Empresas":5},"Febrero":{"Doble Play":70,"One Play":45,"Triple Play":25,"Full Claro":25,"Pospago":5,"Empresas":5},"Marzo":{"Doble Play":70,"One Play":45,"Triple Play":25,"Full Claro":25,"Pospago":5,"Empresas":5},"Abril":{"Doble Play":70,"One Play":45,"Triple Play":25,"Full Claro":25,"Pospago":5,"Empresas":5},"Mayo":{"Doble Play":70,"One Play":45,"Triple Play":25,"Full Claro":25,"Pospago":5,"Empresas":5},"Junio":{"Doble Play":70,"One Play":45,"Triple Play":25,"Full Claro":25,"Pospago":5,"Empresas":5},"Julio":{"Doble Play":70,"One Play":45,"Triple Play":25,"Full Claro":25,"Pospago":5,"Empresas":5},"Agosto":{"Doble Play":70,"One Play":45,"Triple Play":25,"Full Claro":25,"Pospago":5,"Empresas":5},"Septiembre":{"Doble Play":70,"One Play":45,"Triple Play":25,"Full Claro":25,"Pospago":5,"Empresas":5},"Octubre":{"Doble Play":70,"One Play":45,"Triple Play":25,"Full Claro":25,"Pospago":5,"Empresas":5},"Noviembre":{"Doble Play":50,"One Play":30,"Triple Play":20,"Full Claro":15,"Pospago":5,"Empresas":5},"Diciembre":{"Doble Play":70,"One Play":45,"Triple Play":25,"Full Claro":25,"Pospago":5,"Empresas":5}},"SELLER":{"Enero":15,"Febrero":15,"Marzo":15,"Abril":15,"Mayo":15,"Junio":15,"Julio":15,"Agosto":15,"Septiembre":15,"Octubre":15,"Noviembre":15,"Diciembre":15},"updatedAt":"2026-11-05T14:45:00.000Z"};
 
     // ======================================================================

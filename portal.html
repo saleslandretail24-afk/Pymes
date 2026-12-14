@@ -1056,19 +1056,35 @@
         font-size: 0.75rem !important;
       }
 
+      .admin-topbar {
+        position: relative !important;
+        padding: 0.55rem 0.75rem !important;
+      }
+
+      .viewer-exec-ribbon {
+        padding: 0.45rem 0.65rem !important;
+      }
+
       .viewer-ribbon-top {
-        flex-direction: column !important;
-        align-items: stretch !important;
+        flex-direction: row !important;
+        align-items: center !important;
+        justify-content: space-between !important;
+        gap: 0.4rem !important;
       }
 
       .viewer-ribbon-top>div {
-        width: 100%;
-        justify-content: space-between;
+        width: auto !important;
+        flex-wrap: wrap !important;
+        gap: 0.35rem !important;
+      }
+
+      #viewer-active-title {
+        font-size: 0.8rem !important;
       }
 
       #dashboard-iframe {
-        height: calc(100dvh - 140px) !important;
-        min-height: 480px !important;
+        height: calc(100dvh - 115px) !important;
+        min-height: 580px !important;
         border-radius: 10px !important;
       }
 
@@ -1267,7 +1283,7 @@
         </div>
         <div style="line-height:1.5; color:#94a3b8;">
           • <strong>Últ. actualización:</strong><br>
-          &nbsp;&nbsp;<strong class="update-timestamp" id="last-update-timestamp" style="color:#10b981;">14/12/2026 12:49 PM</strong><br>
+          &nbsp;&nbsp;<strong class="update-timestamp" id="last-update-timestamp" style="color:#10b981;">14/12/2026 01:08 PM</strong><br>
           • <strong>Pymes Consolidado:</strong> En Vivo<br>
           • <strong>Retail Consolidado:</strong> En Vivo<br>
           • <strong>Seguridad:</strong> Cifrado SSO
@@ -1286,7 +1302,7 @@
           </button>
           <div class="topbar-title-group">
             <span class="topbar-crumb" id="topbar-crumb">DIRECCIÓN COMERCIAL • PANEL ADMINISTRATIVO • ⏱️ ACTUALIZADO:
-              <strong class="update-timestamp" id="topbar-update-timestamp">14/12/2026 12:49 PM</strong></span>
+              <strong class="update-timestamp" id="topbar-update-timestamp">14/12/2026 01:08 PM</strong></span>
             <h1 class="topbar-heading" id="topbar-heading">Centro de Control • Dashboards Consolidados Salesland</h1>
           </div>
         </div>
